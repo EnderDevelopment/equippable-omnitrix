@@ -1,0 +1,12 @@
+name: Omnitrix
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  omnitrix:
+    description: Get or manage the Omnitrix.
+    usage: /omnitrix [give]
+permissions:
+  omnitrix.give:
+    description: Allows receiving the Omnitrix item.
+    default: op
